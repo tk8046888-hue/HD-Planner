@@ -1,0 +1,32 @@
+﻿BLOOM   /   2027 LIFE PLANNER
+
+Extract the ZIP. Open index.html in a regular desktop browser. Keep the file in the same location and use the same browser profile. The file works directly offline. For phone or tablet access, a seller can host index.html and sw.js together in a dedicated HTTPS directory. Open online once and allow the offline cache to finish before disconnecting.
+
+Start with the sample month. Choose Settings > Remove sample data before adding your records. Pick your currency. Use the month arrows or select the month name to jump to a date.
+
+1. Add transaction records income or an expense. Select any record to edit or delete.
+2. Budget sets a monthly spending limit. Savings records the amount set aside this month per goal. Total savings sums all months, so enter new contributions only.
+3. Bills reserves unpaid amounts. Pay moves the bill to expenses on its due date. Debt payments also appear in expenses. Avoid entering them twice.
+4. Safe to spend subtracts expenses, unpaid bills and savings from monthly income. It stops at zero and does not carry balances between months.
+5. Calendar includes assignments and bills. Choose a day to add a plan. Habits repeat daily. Use the weekly dots to check off each day. Select the habit name to edit it. Journal stores dated entries. Vision board accepts photos and text.
+
+Use Settings to export a private JSON backup regularly. Restore replaces current data. Browser storage is limited, especially for photos, and is not encrypted by the planner. No accounts or automatic syncing. Clearing site data can erase entries.
+
+
+PERSONALIZE & PROTECT
+
+Open Settings from the sidebar or mobile Menu. Pick Original for individual page styles or one of five coordinated themes. Enter a name, optionally select a PNG, JPEG or WebP logo, and choose Save identity. Reset name & logo returns the original name and flower.
+
+Choose one lock method. Enter a 6-12 digit PIN twice or tap or drag through 4-9 different dots in the same order twice. Use Lock now before stepping away. The planner also locks on reload. Use one tab at a time and close other open copies before setting a lock. Changing or removing the lock requires the current entry.
+
+Locking encrypts the local planner in this browser. Keep your device secured as well. There is no recovery service. A forgotten lock requires erasing the local planner and restoring an earlier backup. Backup files include your entries and branding in plain text without the lock. Keep them private.
+
+Reset data clears entries and budgets after you type RESET. It keeps your lock and a local restore point. Erase permanently deletes the planner, lock and local restore point. It does not delete downloaded backups. To keep your own entries and only remove examples, use Remove sample data instead.
+Under Settings > Appearance, choose Light or Dark. This setting is saved separately from the color theme and also applies on the lock screen.
+
+
+RESTORE DATA
+
+Settings > Save restore point saves a copy in this browser. Reset data and Remove sample data also save a copy automatically. Only one restore point is kept. Choose Restore data to bring that copy back immediately. If there are current entries or budgets, they become the next restore point so you can switch back.
+
+On another device, after clearing browser storage, or after a permanent erase, choose Import JSON backup and select a previously exported file. Exports contain only your current planner and are unencrypted. Keep regular backups outside the browser.

@@ -1,0 +1,12 @@
+node_modules/
+.tools/
+node-tools.zip
+sha.txt
+dist/
+.env*
+.vercel/
+*.zip
+.test-build/
+debug.log
+Planner-Images/
+Planner-Originals/

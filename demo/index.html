@@ -1,0 +1,32 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloom 2027 · Budget &amp; Life Planner Preview</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}body{background:#f9f6ef;color:#304739;font:16px system-ui,sans-serif;text-align:center;margin:0 auto;padding:24px 14px;max-width:1120px}h1{font:normal clamp(27px,4vw,45px) Georgia;margin:10px 0}small{letter-spacing:3px;font-weight:600}p{color:#536558;margin:8px auto 20px}nav,footer{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;align-items:center}button,a{cursor:pointer;font:inherit;color:inherit;border:1px solid #cbd5c6;background:#fffdf8;padding:9px 13px;border-radius:22px;text-decoration:none}button:hover,button[aria-pressed=true]{background:#304739;color:white}img{display:block;width:100%;max-width:min(100%,max(680px,77vh));height:auto;margin:15px auto;border-radius:14px;box-shadow:0 5px 14px #2d43341c}footer{gap:14px}output{min-width:65px}nav button{font-size:14px}@media(max-width:580px){nav button{padding:7px 9px}p{font-size:14px}footer{gap:6px;font-size:14px}}
+</style></head><body>
+<small>VIEW-ONLY DEMO</small><h1>Bloom 2027 Budget &amp; Life Planner</h1>
+<p>Explore ten screenshots with sample entries. Tap an image to see it full size.</p>
+<nav aria-label="Planner sections"></nav>
+<a id="full" style="display:block;padding:0;border:none;background:none" href="01-overview.png" target="_blank" rel="noopener"><img width="2800" height="2240" src="01-overview.png" alt="Budget overview"></a>
+<footer><button id="prev">← Back</button><output aria-live="polite"></output><button id="next">Next →</button></footer>
+<script>
+const names=['Overview','Budget','Transactions','Bills','Savings','Debt','Study','Vision board','Journal','Habits']
+const files=['overview','budget','transactions','bills','savings','debt','study','vision','journal','habits']
+const nav=document.querySelector('nav'),img=document.querySelector('img')
+let index=0
+function show(i){
+ index=(i+names.length)%names.length
+ const file=String(index+1).padStart(2,'0')+'-'+files[index]+'.png'
+ img.alt=names[index]+' planner screenshot'
+ img.src=file
+ document.getElementById('full').href=file
+ document.querySelector('output').textContent=(index+1)+' / '+names.length
+ Array.from(nav.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===index)))
+}
+names.forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);nav.append(b)})
+document.getElementById('prev').onclick=()=>show(index-1)
+document.getElementById('next').onclick=()=>show(index+1)
+document.onkeydown=e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)}
+show(0)
+</script></body></html>
